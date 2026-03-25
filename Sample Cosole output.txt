@@ -1,0 +1,23 @@
+--- College Admission System ---
+1. Register Student
+2. Process Applications (Admin)
+3. View Selected Students
+4. Exit
+Enter choice: 1
+Enter name: Alice
+Enter marks: 88
+Available Courses:
+1. Computer Science
+2. Electronics
+3. Mechanical
+Select course ID: 1
+Student registered successfully!
+
+--- College Admission System ---
+Enter choice: 2
+Application of Alice for Computer Science => Approved
+
+--- College Admission System ---
+Enter choice: 3
+--- Selected Students ---
+Alice | Computer Science | Marks: 88.0
